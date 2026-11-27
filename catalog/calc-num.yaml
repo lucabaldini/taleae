@@ -1,0 +1,18 @@
+title: "Note di Calcolo Numerico"
+
+authors:
+  - federico-poloni
+
+language: it
+
+licensing:
+  content: CC-BY-NC-SA-4.0
+
+links:
+  pdf: https://github.com/fph/note-calcolo-numerico/releases/download/latest/notes.pdf
+  repo: https://github.com/fph/note-calcolo-numerico
+
+level: LT
+
+topics:
+  - Numerical Analysis

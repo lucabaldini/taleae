@@ -105,6 +105,15 @@ alessandro-pitanti:
   role: staff
   email: alessandro.pitanti@unipi.it
 
+federico-poloni:
+  name: Federico
+  surname: Poloni
+  institution: Università di Pisa
+  department: Dipartimento di Informatica
+  role: staff
+  email: federico.poloni@unipi.it
+  website: https://pages.di.unipi.it/fpoloni/
+
 leonardo-robol:
   name: Leonardo
   surname: Robol
