@@ -58,6 +58,7 @@ class LinkType(StrEnum):
     PDF = "pdf"
     EPUB = "epub"
     HTML = "html"
+    RELASE = "release"
     REPO = "repo"
 
 
