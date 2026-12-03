@@ -5,7 +5,7 @@ preview:
 catalog:
 	python tools/build_catalog.py
 
-publish:
+publish: catalog
 	mkdocs gh-deploy --force
 
 clean:
