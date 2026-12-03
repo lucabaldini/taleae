@@ -73,6 +73,14 @@ jacopo-omodei:
   department: Dipartimento di Fisica
   role: studente
 
+andrea-pallottini:
+  name: Adrea
+  surname: Pallottini
+  institution: Università di Pisa
+  department: Dipartimento di Fisica
+  role: staff
+  email: andrea.pallottini@unipi.it
+
 giacomo-pannocchia:
   name: Giacomo
   surname: Pannocchia
